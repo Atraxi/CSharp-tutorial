@@ -23,7 +23,20 @@ namespace EwaLearning.Modules
         // public conatructor is accessible element in the code or library
         {
             Strikes = 0;
+
+
+
             RemainingDuration = remainingDuration;
+        }
+
+        public override string GetStrikeMessage()
+        {
+            throw new NotImplementedException();
+        }
+
+        public override void ModuleStrikeHandler()
+        {
+            throw new NotImplementedException();
         }
     }
 }

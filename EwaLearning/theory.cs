@@ -123,4 +123,84 @@ internal abstract class BaseModule
     }
 }
 
+/*
+8.  DECLARATION INSTANTATION ASSIGMENT CALLING IMPLEMENTATION   
+    
+In TWINCAT
+
+    - Declaring - Defines that a variable exists and its type
+    - Instantiation - Creating an instance of a Function Block so it has its own internal state. 
+    In TwinCAT, instantiation happens implicitly when the FB variable is declared. Calling it activates the instance’s logic. You do not explicitly allocate it like in C#.
+
+NOTE: In TwinCAT Declaration of Variable becomes its instantiation at the same time!
+
+    - Calling - Executing the Function Block’s code for the current PLC cycle.
+    - Assigment - Setting values to variables or FB inputs/outputs. This copies a value into the FB instance’s variable. No execution happens by itself. It is just assigning value or another variable to the vairable.
+    - Implementation - The implementation is the code body of a Function Block (FB), Function, or Program — the logic that runs when it is called.
+         The FB declaration defines its interface (inputs, outputs, internals)
+         The implementation is everything inside the FB body
+         Every FB instance shares the same implementation but has its own state
+
+In C#
+
+    - Declaring - Defines a variable name and type, but no object yet. The variable exists, but it points to nothing (null) until instantiated.
+    - Instantiation - Allocating a new object in memory. This creates a distinct object instance on the heap(area of memory).
+   
+NOTE: In C# and other langauges Declaration and Instantiation are two separated steps!
+
+    - Calling - Invoking a method on an object. Executes code immediately. Unlike TwinCAT, this is not scan-based.
+    - Assigment - Giving a variable a value or reference. For objects, assignment usually copies a reference, not the object itself.
+    - Implementation - The implementation is the method bodies inside a class or struct.
+        The class declaration defines the type and its members
+        The implementation is the code inside methods and property bodies
+        All objects of the class share the same implementation, but have separate data
+  
+Key Mental Model Difference
+
+TwinCAT FBs:
+Declaring an FB creates the instance. Calling it runs it each cycle.
+
+C# classes:
+Declaring does not equal instantiating. You must explicitly create objects with new.
+
+
+NOTE: Declaration and Implementation don't have to be provided in the same place. 
+
+NOTE: Class is not an object or thing by itself. You can instantiate class which is the action of creating an object of specific class. 
+
+
+Recap:
+
+Implementation - This is the step of code creation and it is only relevant at that stage. At that time you describe your class/type features, structure, behavior, functionalities. 
+
+Declaring - I need the space in memory for later for the variable of specific type. Type is telling computer how much memory I need.
+
+Assigment - Assigment affects state not existance. Put an object into a variable - the variable is now becomes this object. On memory level the value in the memory space is overriten.
+Assigment happens in the constructor but not only. Assigment happens on various levels. Also : new Motor() - new in assigment actually means constructor and empty brackets runs the function.
+
+Instantiation - I allocate memory for the instance of declared type. Instantiation is the act of creating a concrete instance at a specific memory location, and initializing it ther with specific values or paramters.
+The core of the instantiation is to run the constructor function but for that you need memory allocation and memory zeroed. 
+NOTE: If you don't provide declaration and assigment the program will actually do it for you behind your back!!!
+
+Calling - Run the function. Brackets mean calling. CPU actually goes to the implementation of the function and reads the instruction translated to binary langauge. 
+
+
+OBJECT VS FUNCTION
+Object is a thing! It requires instantiation.
+Function doesn't require instantiation.
+
+Brackets, Parenthesis, Chevrons
+*/
+
+
+/* Brackets notation in programming 
+  
+  
+Bracket = []   - for accessing arrays and lists elements, sometimes convenience for creating array or list
+Parenthesis = () - function calls 
+Braces = {} - implementation code, also used as container for loops/conditions 
+Chevron = <> - used to define on hwhat type of data you are working - for instance list of strings or integers. 
+
+*/
+
 
