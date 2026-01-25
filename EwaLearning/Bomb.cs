@@ -1,4 +1,5 @@
 ﻿using EwaLearning.Modules;
+using Microsoft.VisualBasic;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -20,7 +21,17 @@ namespace EwaLearning
 
             Timer = timer;
             PuzzleModulesList = puzzleModulesList;
-
         }
+        public string BombStart()
+        {
+            Timer.StartTimer();
+
+            return $"Your Timer Started! Disarm the bomb";
+                
+            // The target functionality: user will se the bomb and the text to display
+        }
+
+
+
     }
 }
