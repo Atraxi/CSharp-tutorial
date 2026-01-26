@@ -193,7 +193,8 @@ Brackets, Parenthesis, Chevrons
 */
 
 
-/* Brackets notation in programming 
+/* 
+9. Brackets notation in programming 
   
   
 Bracket = []   - for accessing arrays and lists elements, sometimes convenience for creating array or list
@@ -204,3 +205,28 @@ Chevron = <> - used to define on hwhat type of data you are working - for instan
 */
 
 
+/*
+10. Underscore '_' as not necessary input parameter
+*/
+
+
+/*
+11. Function in csharp:
+
+A function in c# works in a similar way to matlabe function but here it is a class that can be assigned to variable becoming an object that a developer writes implementation for. 
+The definition of function is following: input parameter => implementation of the function.
+The function has a set of fancy methods embeded to make using it nice and smoth.
+
+ */
+
+/*
+var count = 5;
+int index = count++; // index = count, and then count = count + 1
+Console.WriteLine(index);//5
+Console.WriteLine(count);//6
+
+var count = 5;
+int index2 = ++count; //  count = count + 1, and then index = count
+Console.WriteLine(index);//6
+Console.WriteLine(count);//6
+ */

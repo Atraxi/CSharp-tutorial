@@ -26,10 +26,11 @@ namespace EwaLearning.Modules // namespace is organized like a folder
             BombTimer = bombTimer;
         }
 
-        public abstract string GetStrikeMessage();
-      
 
         // Error handling
+        public abstract string GetStrikeMessage();
+
+        public abstract void ModuleStrikeHandler();
 
         public void StrikeHandler()
         {
@@ -40,10 +41,5 @@ namespace EwaLearning.Modules // namespace is organized like a folder
             }
             ModuleStrikeHandler();
         }
-
-        public abstract void ModuleStrikeHandler();
-        
-
-
     }
 }

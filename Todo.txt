@@ -1,0 +1,7 @@
+TODO
+1. Add function to start the bomb - done
+2. Function for timer to start - done
+3. Timer shall to operate on c#timer - done
+4. Bomb return text to be displayed - done~
+	4 bonus. make return text fancy and show the timer
+5. Some small exercise for Ewa to use interface
