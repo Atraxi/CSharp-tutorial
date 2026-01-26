@@ -26,7 +26,7 @@ list.Add(new PuzzleModuleWire(1)); //Add elements to the list - so the one modul
 //Step 2: Instantiation with Bomb constructor
 var bomb = new Bomb(
     
-    new EwaLearning.Modules.Timer(0, 300), list 
+    timer: new EwaLearning.Modules.Timer(0, 300), puzzleModulesList: list 
 
     ); // we call here constractor by "new" and call it by parenthesis and the end. So vairbale named "bomb" has assigned instance of Bomb class.
 
